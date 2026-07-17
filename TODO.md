@@ -1,0 +1,4 @@
+- [x] Update footer bottom bar in `components/Footer.tsx` to include "Designed by Xtrapush" with external link to `https://xtrapush.space`
+- [x] Style "Xtrapush" to be slightly larger, clearly visible, no letter spacing, and theme-blended color
+- [ ] Run critical-path validation for affected footer area
+- [ ] Mark completed items and summarize testing status
